@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8">
+  
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+  <script src="https://cdn.jsdelivr.net/npm/vega@5.20.2"></script>
+  
+  <script src="https://cdn.jsdelivr.net/npm/vega-lite@5.1.0"></script>
+  
+  <script src="https://cdn.jsdelivr.net/npm/vega-embed@6.17.0"></script>
+
+
+  <title>Vega-Lite graph </title>
+
+  <link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+  <!-- header-->
+  <div class="header">
+    <h1>The Sweet Crisis: How Sugar Consumption is Shaping Australia's Health</h1>
+    <p class="subtitle">A data-driven exploration of beverage consumption, obesity, and regional health disparities</p>
+  </div>
+
+  <!-- Section1: introduction -->
+  <section class="intro">
+    <h2>Australia's Rising Health Challenge</h2>
+    <div class="left">
+      <div id="choropleth_map"></div> <!-- world map -->
+      <p>Australia ranks among the countries with the highest obesity rates globally...</p>
+    </div>
+    <div class="right">
+      <div id="linechart_1"></div> <!-- world comparison line chart -->
+      <p>Australia ranks among the countries with the highest obesity rates globally...</p>
+    </div>
+  </section>
+
+  <!-- Section 2: sugar intake -->
+  <section class="sugar-intake">
+    <h2>Where Does Our Sugar Come From?</h2>
+    <div class="two-column">
+      <div class="left">
+        <div id="pie"></div> <!-- pie chart -->
+        <p>Australians consume large volumes of beverages daily...</p>
+      </div>
+      <div class="right">
+        <div id="bar_4"></div> <!-- Stack bar chart -->
+        <p>Most beverages are sugar-sweetened rather than artificially sweetened...</p>
+      </div>
+    </div>
+    <div class="full_width">
+      <div id="bar_2"></div> <!-- beverage time change bar chart -->
+      <p>Australia ranks among the countries with the highest obesity rates globally...</p>
+    </div>
+  </section>
+
+  <!-- Section 3: Relationship between sweetened beverage and obesity(bmi) -->
+  <section class="Relationship">
+    <h2>Age and Gender Patterns in Sugar Intake</h2>
+    <div class="two-column">
+      <div class="left">
+        <div id="bar_3"></div> <!-- suger intake from beverage by age bar chart-->
+        <p>Young adults aged 18-29, especially males...</p>
+      </div>
+      <div class="right">
+        <div id="heatmap"></div> <!-- beverage consumption by BMI-->
+        <p>From 2018-19 to 2023-24, sugar from soft drinks decreased...</p>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- Section 4: Region Comparison -->
+  <section class="regional">
+    <h2>Where is the Crisis Most Severe?</h2>
+    <div class="two-column">
+      <div class="left">
+        <div id="australia_state_obesity_map"></div> <!-- australia region comparison map -->
+        <p>Western Australia shows the highest rate at 68.1%...</p>
+      </div>
+      <div class="right">
+        <div id="plot"></div> <!-- detailed australia region plot chart -->
+        <p>Rural areas show higher obesity rates...</p>
+      </div>
+    </div>
+  </section>
+
+  
+
+
+  <!-- Section 6: Conclusion -->
+  <section class="conclusion">
+    <h2>What Can We Do?</h2>
+    <ul>
+      <li>Reduce sugar-sweetened beverage consumption</li>
+      <li>Pay special attention to energy drink consumption among youth</li>
+      <li>Address regional health disparities</li>
+    </ul>
+  </section>
+
+  <!-- footer -->
+  <footer>
+    <p><strong>Designed By:</strong> Chisato Eguchi</p>
+    <p><strong>Published on:</strong> 5/26/2026</p>
+    <p><strong>Data Source:</strong></p>
+    <p>WORLD OBESITY - Prevalence of adult overweight & obesity (%)<br>
+      URL: <a href="https://data.worldobesity.org/tables/prevalence-of-adult-overweight-obesity-2/">https://data.worldobesity.org/tables/prevalence-of-adult-overweight-obesity-2/</a></p>
+    <p>ABS - Apparent Consumption of Selected Foodstuffs, Australia<br>
+      URL: <a href="https://www.abs.gov.au/statistics/health/food-and-nutrition/apparent-consumption-selected-foodstuffs-australia/2023-24#data-downloads">https://www.abs.gov.au/statistics/health/food-and-nutrition/apparent-consumption-selected-foodstuffs-australia/2023-24#data-downloads</a></p>
+    <p>ABS - Sweetened beverages<br>
+      URL: <a href="https://www.abs.gov.au/statistics/health/food-and-nutrition/sweetened-beverages/latest-release#sugars-and-caffeine-intake-from-sweetened-beverages/">https://www.abs.gov.au/statistics/health/food-and-nutrition/sweetened-beverages/latest-release#sugars-and-caffeine-intake-from-sweetened-beverages</a></p>
+    <p>AIHW - Overweight and obesity<br>
+      URL: <a href="https://www.aihw.gov.au/reports/overweight-obesity/overweight-and-obesity/data">https://www.aihw.gov.au/reports/overweight-obesity/overweight-and-obesity/data</a></p>
+    </footer>
+
+
+  <script src="dv.js"></script>
+</body>
+
+</html>

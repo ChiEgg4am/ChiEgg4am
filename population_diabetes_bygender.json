@@ -1,0 +1,95 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "description": "A population pyramid for diabetes prevalence in Australia in 2021.",
+  "data": {"url": "population_diabetes_bygender.csv"},
+  "spacing": 0,
+  "hconcat": [
+    {
+      "transform": [
+        {"filter": {"field": "Sex", "equal": "Female"}}
+      ],
+      "title": "Female",
+      "mark": "bar",
+      "encoding": {
+        "y": {
+          "field": "Age",
+          "type": "ordinal",
+          "axis": null,
+          "sort": null
+        },
+        "x": {
+          "field": "Population",
+          "type": "quantitative",
+          "title": "population",
+          "axis": {"format": "s"},
+          "sort": "descending",
+          "scale": {"reverse": true}
+        },
+        "color": {
+          "field": "Sex",
+          "type": "nominal",
+          "scale": {"range": ["#675193", "#ca8861"]},
+          "legend": null
+        },
+        "tooltip": [
+          {"field": "Age", "type": "ordinal", "title": "Age Group"},
+          {"field": "Sex", "type": "nominal"},
+          {"field": "Population", "type": "quantitative", "format": ","}
+        ]
+      }
+    },
+    {
+      "width": 60,
+      "view": {"stroke": null},
+      "mark": {
+        "type": "text",
+        "align": "center"
+      },
+      "encoding": {
+        "y": {
+          "field": "Age",
+          "type": "ordinal",
+          "axis": null,
+          "sort": null
+        },
+        "text": {"field": "Age", "type": "nominal"}
+      }
+    },
+    {
+      "transform": [
+        {"filter": {"field": "Sex", "equal": "Male"}}
+      ],
+      "title": "Male",
+      "mark": "bar",
+      "encoding": {
+        "y": {
+          "field": "Age",
+          "type": "ordinal",
+          "title": null,
+          "axis": null,
+          "sort": null
+        },
+        "x": {
+          "field": "Population",
+          "type": "quantitative",
+          "title": "population",
+          "axis": {"format": "s"}
+        },
+        "color": {
+          "field": "Sex",
+          "type": "nominal",
+          "legend": null
+        },
+        "tooltip": [
+          {"field": "Age", "type": "ordinal", "title": "Age Group"},
+          {"field": "Sex", "type": "nominal"},
+          {"field": "Population", "type": "quantitative", "format": ","}
+        ]
+      }
+    }
+  ],
+  "config": {
+    "view": {"stroke": null},
+    "axis": {"grid": false}
+  }
+}

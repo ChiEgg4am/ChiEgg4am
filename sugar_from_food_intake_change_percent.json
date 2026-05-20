@@ -1,0 +1,54 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "title": "Change in Free Sugar Contribution (2018-19 to 2023-24)",
+  "description": "A bar chart showing the percentage point change in free sugar contribution from leading food groups.",
+  "data": {
+    "url": "sugar_from_food_intake_change_percent.csv"
+  },
+  "encoding": {
+    "y": {
+      "field": "Food_Group",
+      "type": "nominal",
+      "title": null,
+      "axis": {
+        "domain": false,
+        "ticks": false,
+        "labelAngle": 0,
+        "labelPadding": 4
+      },
+      "sort": null
+    },
+    "x": {
+      "field": "Change",
+      "type": "quantitative",
+      "title": "Change (percentage points)",
+      "scale": {"padding": 20},
+      "axis": {
+        "gridColor": {
+          "condition": {"test": "datum.value === 0", "value": "black"},
+          "value": "#ddd"
+        }
+      }
+    }
+  },
+  "layer": [
+    {
+      "mark": "bar"
+    },
+    {
+      "mark": {
+        "type": "text",
+        "align": {"expr": "datum.Change < 0 ? 'right' : 'left'"},
+        "dx": {"expr": "datum.Change < 0 ? -2 : 2"}
+      },
+      "encoding": {
+        "text": {"field": "Change", "type": "quantitative", "format": "+.1f"}
+      }
+    }
+  ],
+  "config": {
+    "view": {"stroke": null}
+  },
+  "width": 500,
+  "height": 300
+}

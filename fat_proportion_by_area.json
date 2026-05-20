@@ -1,0 +1,57 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "title": {
+    "text": "Age-standardised proportion of adults living with overweight and obesity",
+    "subtitle": "By remoteness area, Primary Health Network (PHN) areas, 2022",
+    "fontSize": 16,
+    "subtitleFontSize": 12
+  },
+  "width": 600,
+  "height": 800,
+  "data": {
+    "url": "fat_proportion_by_area.csv"
+  },
+  "mark": {
+    "type": "circle",
+    "size": 80,
+    "opacity": 0.8
+  },
+  "encoding": {
+    "y": {
+      "field": "phn",
+      "type": "nominal",
+      "title": "PHN area name",
+      "sort": {"field": "percentage", "order": "descending"},
+      "axis": {
+        "labelLimit": 300,
+        "labelFontSize": 10
+      }
+    },
+    "x": {
+      "field": "percentage",
+      "type": "quantitative",
+      "title": "Age-standardised proportion (%) of adults living with overweight and obesity",
+      "scale": {"domain": [40, 90]}
+    },
+    "color": {
+      "field": "state",
+      "type": "nominal",
+      "scale": {
+        "domain": ["NSW", "VIC", "QLD", "SA", "WA", "TAS", "NT", "ACT", "VIC/NSW"],
+        "range": ["#4472C4", "#ED7D31", "#A5A5A5", "#FFC000", "#5B9BD5", "#70AD47", "#264478", "#9E480E", "#997300"]
+      },
+      "legend": {"title": "State/Territory"}
+    },
+    "tooltip": [
+      {"field": "phn", "type": "nominal", "title": "PHN Area"},
+      {"field": "state", "type": "nominal", "title": "State"},
+      {"field": "percentage", "type": "quantitative", "title": "Percentage", "format": ".1f"},
+      {"field": "ci_low", "type": "quantitative", "title": "95% CI Low", "format": ".1f"},
+      {"field": "ci_high", "type": "quantitative", "title": "95% CI High", "format": ".1f"}
+    ]
+  },
+  "config": {
+    "view": {"stroke": null},
+    "font": "Arial"
+  }
+}

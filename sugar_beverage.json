@@ -1,0 +1,111 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "title": "Free sugar, proportion contribution from leading sub-major food groups, 2018-19 to 2023-24",
+  "width": 600,
+  "height": 400,
+  "data": {
+    "values": [
+      {"category": "Sugar, honey and syrups", "year": "2018-19", "percent": 22.0},
+      {"category": "Sugar, honey and syrups", "year": "2019-20", "percent": 21.5},
+      {"category": "Sugar, honey and syrups", "year": "2020-21", "percent": 21.8},
+      {"category": "Sugar, honey and syrups", "year": "2021-22", "percent": 21.2},
+      {"category": "Sugar, honey and syrups", "year": "2022-23", "percent": 21.0},
+      {"category": "Sugar, honey and syrups", "year": "2023-24", "percent": 20.5},
+      
+      {"category": "Soft drinks", "year": "2018-19", "percent": 15.8},
+      {"category": "Soft drinks", "year": "2019-20", "percent": 15.5},
+      {"category": "Soft drinks", "year": "2020-21", "percent": 16.0},
+      {"category": "Soft drinks", "year": "2021-22", "percent": 15.3},
+      {"category": "Soft drinks", "year": "2022-23", "percent": 15.0},
+      {"category": "Soft drinks", "year": "2023-24", "percent": 14.8},
+      
+      {"category": "Chocolate", "year": "2018-19", "percent": 10.2},
+      {"category": "Chocolate", "year": "2019-20", "percent": 10.5},
+      {"category": "Chocolate", "year": "2020-21", "percent": 11.0},
+      {"category": "Chocolate", "year": "2021-22", "percent": 10.8},
+      {"category": "Chocolate", "year": "2022-23", "percent": 11.2},
+      {"category": "Chocolate", "year": "2023-24", "percent": 10.5},
+      
+      {"category": "Other confectionery", "year": "2018-19", "percent": 6.8},
+      {"category": "Other confectionery", "year": "2019-20", "percent": 6.5},
+      {"category": "Other confectionery", "year": "2020-21", "percent": 6.2},
+      {"category": "Other confectionery", "year": "2021-22", "percent": 6.8},
+      {"category": "Other confectionery", "year": "2022-23", "percent": 7.0},
+      {"category": "Other confectionery", "year": "2023-24", "percent": 6.5},
+      
+      {"category": "Sweet biscuits", "year": "2018-19", "percent": 6.0},
+      {"category": "Sweet biscuits", "year": "2019-20", "percent": 5.8},
+      {"category": "Sweet biscuits", "year": "2020-21", "percent": 5.5},
+      {"category": "Sweet biscuits", "year": "2021-22", "percent": 5.8},
+      {"category": "Sweet biscuits", "year": "2022-23", "percent": 6.0},
+      {"category": "Sweet biscuits", "year": "2023-24", "percent": 5.7},
+      
+      {"category": "Fruit and vegetable juices and drinks", "year": "2018-19", "percent": 6.2},
+      {"category": "Fruit and vegetable juices and drinks", "year": "2019-20", "percent": 6.0},
+      {"category": "Fruit and vegetable juices and drinks", "year": "2020-21", "percent": 5.8},
+      {"category": "Fruit and vegetable juices and drinks", "year": "2021-22", "percent": 6.0},
+      {"category": "Fruit and vegetable juices and drinks", "year": "2022-23", "percent": 5.8},
+      {"category": "Fruit and vegetable juices and drinks", "year": "2023-24", "percent": 5.5},
+      
+      {"category": "Electrolyte and energy drinks", "year": "2018-19", "percent": 2.0},
+      {"category": "Electrolyte and energy drinks", "year": "2019-20", "percent": 2.2},
+      {"category": "Electrolyte and energy drinks", "year": "2020-21", "percent": 2.5},
+      {"category": "Electrolyte and energy drinks", "year": "2021-22", "percent": 2.8},
+      {"category": "Electrolyte and energy drinks", "year": "2022-23", "percent": 2.8},
+      {"category": "Electrolyte and energy drinks", "year": "2023-24", "percent": 3.0}
+    ]
+  },
+  "mark": "bar",
+  "encoding": {
+    "y": {
+      "field": "category",
+      "type": "nominal",
+      "title": "Sub-major groups",
+      "sort": [
+        "Sugar, honey and syrups",
+        "Soft drinks",
+        "Chocolate",
+        "Other confectionery",
+        "Sweet biscuits",
+        "Fruit and vegetable juices and drinks",
+        "Electrolyte and energy drinks"
+      ],
+      "axis": {
+        "labelLimit": 300
+      }
+    },
+    "x": {
+      "field": "percent",
+      "type": "quantitative",
+      "title": "Percent",
+      "scale": {"domain": [0, 24]}
+    },
+    "color": {
+      "field": "year",
+      "type": "nominal",
+      "title": "Year",
+      "scale": {
+        "domain": ["2018-19", "2019-20", "2020-21", "2021-22", "2022-23", "2023-24"],
+        "range": ["#5DADE2", "#2874A6", "#E67E22", "#922B21", "#EC7063", "#6C3483"]
+      }
+    },
+    "xOffset": {
+      "field": "year"
+    },
+    "tooltip": [
+      {"field": "category", "type": "nominal", "title": "Category"},
+      {"field": "year", "type": "nominal", "title": "Year"},
+      {"field": "percent", "type": "quantitative", "title": "Percent", "format": ".1f"}
+    ]
+  },
+  "config": {
+    "axis": {
+      "labelFontSize": 11,
+      "titleFontSize": 12
+    },
+    "legend": {
+      "labelFontSize": 11,
+      "titleFontSize": 12
+    }
+  }
+}

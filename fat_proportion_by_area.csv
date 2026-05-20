@@ -1,0 +1,30 @@
+phn,state,percentage,ci_low,ci_high
+Northern Sydney,NSW,46.4,40.4,52.3
+Central and Eastern Sydney,NSW,57.6,52.6,62.6
+Western Sydney,NSW,64.7,59.3,70.1
+Nepean Blue Mountains,NSW,63.2,52.1,74.3
+South Western Sydney,NSW,66.1,59.4,72.7
+Hunter New England and Central Coast,NSW,59.7,53.1,66.3
+North Coast,NSW,64.9,53.5,76.4
+South Eastern NSW,NSW,71.4,65.2,77.6
+Western NSW,NSW,78.9,68.6,89.2
+Eastern Melbourne,VIC,62.7,57.2,68.3
+South Eastern Melbourne,VIC,65.3,60.5,70.1
+North Western Melbourne,VIC,64.1,58.8,69.4
+Western Victoria,VIC,70.1,60.3,79.8
+Gippsland,VIC,69.2,59.1,79.4
+Murray,VIC/NSW,64.3,54.1,74.4
+Brisbane North,QLD,69.0,62.3,75.7
+Brisbane South,QLD,70.6,65.3,75.9
+Gold Coast,QLD,62.5,52.7,72.3
+Darling Downs and West Moreton,QLD,70.2,61.0,79.4
+Central Queensland Wide Bay & Sunshine Coast,QLD,66.6,59.5,73.7
+Northern Queensland,QLD,69.6,62.8,76.4
+Adelaide,SA,65.4,62.0,68.8
+Country SA,SA,73.2,67.0,79.5
+Perth North,WA,65.5,61.7,69.4
+Perth South,WA,68.4,64.3,72.5
+Country WA,WA,72.4,66.6,78.3
+Tasmania,TAS,69.4,66.0,72.9
+Northern Territory,NT,63.5,59.3,67.8
+Australian Capital Territory,ACT,64.4,61.8,67.1

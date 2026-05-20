@@ -1,0 +1,73 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "title": "Average daily free sugars intake from sweetened beverages, by age and sex, 2023",
+  "data": {
+    "url": "sugar_intake_age_compare.csv"
+  },
+  "width": 600,
+  "height": 400,
+  "encoding": {
+    "x": {
+      "field": "age_group",
+      "type": "nominal",
+      "title": "Age group (years)",
+      "axis": {
+        "labelAngle": -45
+      },
+      "sort": ["2-4(a)", "5-11", "12-17", "18-29", "30-49", "50-64", "65-74", "75 years and over"]
+    },
+    "xOffset": {
+      "field": "sex",
+      "type": "nominal"
+    }
+  },
+  "layer": [
+    {
+      "mark": {
+        "type": "bar",
+        "width": 30
+      },
+      "encoding": {
+        "y": {
+          "field": "grams",
+          "type": "quantitative",
+          "title": "Grams (g)",
+          "scale": {
+            "domain": [0, 30]
+          }
+        },
+        "color": {
+          "field": "sex",
+          "type": "nominal",
+          "scale": {
+            "domain": ["Males", "Females"],
+            "range": ["#6ba3d5", "#2c5985"]
+          },
+          "legend": {
+            "title": null,
+            "orient": "bottom"
+          }
+        }
+      }
+    },
+    {
+      "mark": {
+        "type": "errorbar",
+        "ticks": true
+      },
+      "encoding": {
+        "y": {
+          "field": "lower",
+          "type": "quantitative",
+          "title": "Grams (g)",
+          "scale": {
+            "domain": [0, 30]
+          }
+        },
+        "y2": {
+          "field": "upper"
+        }
+      }
+    }
+  ]
+}

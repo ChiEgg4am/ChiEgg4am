@@ -1,0 +1,136 @@
+Country,Year,Obesity_Rate
+Australia,2007,61.2
+Australia,2011,63.4
+Australia,2014,63.4
+Australia,2022,64
+Belgium,2014,51
+Belgium,2018,55.4
+Canada,2004,56.8
+Canada,2005,57.7
+Canada,2008,60
+Canada,2011,60.4
+Canada,2013,62
+Canada,2017,60.4
+Canada,2019,59.8
+Chile,2003,62.3
+Chile,2009,64.5
+Chile,2016,74.2
+Czech Republic,2000,45
+Czech Republic,2005,52
+Czech Republic,2008,56
+Czech Republic,2010,55
+Estonia,2014,51.3
+Finland,2000,63.6
+Finland,2011,65
+Finland,2012,58
+Finland,2017,67.6
+France,2006,49
+France,2015,49
+France,2017,46.4
+Germany,2012,60
+Hungary,2009,61.6
+Hungary,2014,62.3
+Hungary,2019,67.6
+Ireland,2007,61
+Ireland,2015,61
+Ireland,2017,62
+Ireland,2019,61
+Israel,2015,50.9
+Japan,2000,23.8
+Japan,2001,24.4
+Japan,2002,25.7
+Japan,2003,24.7
+Japan,2004,24
+Japan,2005,24.9
+Japan,2006,25.1
+Japan,2007,24.8
+Japan,2008,24.2
+Japan,2009,25.1
+Japan,2010,25.3
+Japan,2011,25.5
+Japan,2012,23.7
+Japan,2013,24.1
+Japan,2014,24.7
+Japan,2015,23.8
+Japan,2016,25.4
+Japan,2017,25.9
+Japan,2018,26.7
+Japan,2019,27.2
+Korea,2001,29.4
+Korea,2005,30.5
+Korea,2007,31
+Korea,2008,30.1
+Korea,2009,30.5
+Korea,2010,30.2
+Korea,2011,30.7
+Korea,2012,31.8
+Korea,2013,31.5
+Korea,2014,30.8
+Korea,2015,33.4
+Korea,2016,34.5
+Korea,2017,33.7
+Korea,2018,34.3
+Korea,2019,33.7
+Korea,2020,37.8
+Korea,2021,36.7
+Latvia,2014,54.6
+Latvia,2016,54.6
+Latvia,2018,58.7
+Mexico,2000,62.3
+Mexico,2005,69.3
+Mexico,2006,69.5
+Mexico,2007,65.6
+Mexico,2008,65.1
+Mexico,2012,71.3
+Mexico,2016,72.5
+Mexico,2018,75.2
+Mexico,2020,74.1
+New Zealand,2003,60.5
+New Zealand,2007,62.5
+New Zealand,2009,64.7
+New Zealand,2012,64.4
+New Zealand,2013,64.9
+New Zealand,2014,65.2
+New Zealand,2015,65.8
+New Zealand,2016,67
+New Zealand,2017,66.9
+New Zealand,2018,67.1
+New Zealand,2019,65.5
+New Zealand,2020,66.4
+New Zealand,2021,68.1
+Portugal,2015,67.6
+Slovak Republic,2004,50.1
+Slovak Republic,2005,51.6
+Slovak Republic,2008,51.5
+Turkey,2011,55.4
+Turkey,2017,64.4
+United Kingdom,2000,60
+United Kingdom,2001,61.6
+United Kingdom,2002,60.6
+United Kingdom,2003,60.5
+United Kingdom,2004,61.8
+United Kingdom,2005,60.5
+United Kingdom,2006,61.6
+United Kingdom,2007,60.8
+United Kingdom,2008,61.4
+United Kingdom,2009,61.3
+United Kingdom,2010,62.8
+United Kingdom,2011,61.7
+United Kingdom,2012,61.9
+United Kingdom,2013,62.1
+United Kingdom,2014,61.7
+United Kingdom,2015,62.9
+United Kingdom,2016,61.4
+United Kingdom,2017,64.3
+United Kingdom,2018,63.3
+United Kingdom,2019,64.2
+United States,2000,64.5
+United States,2002,65.6
+United States,2004,66.2
+United States,2006,67.3
+United States,2008,67.9
+United States,2010,68.8
+United States,2012,68.6
+United States,2014,70.1
+United States,2016,71
+United States,2018,73.1

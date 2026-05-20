@@ -1,0 +1,72 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "title": {
+    "text": "Sweetened Beverage Consumption by BMI Range, 2023",
+    "subtitle": "Proportion of people 2 years and over - Australia",
+    "fontSize": 18,
+    "subtitleFontSize": 12
+  },
+  "width": 500,
+  "height": 300,
+  "data": {
+    "values": [
+      {"beverage": "Sugar-sweetened", "bmi": "Underweight/healthy", "percentage": 18, "ci_low": 16.1, "ci_high": 19.9},
+      {"beverage": "Sugar-sweetened", "bmi": "Overweight", "percentage": 20.4, "ci_low": 18.4, "ci_high": 22.4},
+      {"beverage": "Sugar-sweetened", "bmi": "Obese", "percentage": 24.9, "ci_low": 23.2, "ci_high": 26.6},
+      {"beverage": "Intense-sweetened", "bmi": "Underweight/healthy", "percentage": 6.3, "ci_low": 5.2, "ci_high": 7.4},
+      {"beverage": "Intense-sweetened", "bmi": "Overweight", "percentage": 10, "ci_low": 8.5, "ci_high": 11.5},
+      {"beverage": "Intense-sweetened", "bmi": "Obese", "percentage": 13.7, "ci_low": 12.2, "ci_high": 15.2},
+      {"beverage": "Total sweetened", "bmi": "Underweight/healthy", "percentage": 23.6, "ci_low": 21.4, "ci_high": 25.8},
+      {"beverage": "Total sweetened", "bmi": "Overweight", "percentage": 28.7, "ci_low": 26.4, "ci_high": 31},
+      {"beverage": "Total sweetened", "bmi": "Obese", "percentage": 35.9, "ci_low": 34, "ci_high": 37.8}
+    ]
+  },
+  "mark": {
+    "type": "rect",
+    "stroke": "white",
+    "strokeWidth": 2
+  },
+  "encoding": {
+    "x": {
+      "field": "beverage",
+      "type": "nominal",
+      "title": "Type of Sweetener",
+      "axis": {
+        "labelAngle": -45,
+        "labelFontSize": 12
+      }
+    },
+    "y": {
+      "field": "bmi",
+      "type": "nominal",
+      "title": "BMI Range",
+      "sort": ["Underweight/healthy", "Overweight", "Obese"],
+      "axis": {
+        "labelFontSize": 12
+      }
+    },
+    "color": {
+      "field": "percentage",
+      "type": "quantitative",
+      "title": "Percentage(%) of Consumers",
+      "scale": {
+        "scheme": "oranges",
+        "domain": [0, 40]
+      },
+      "legend": {
+        "orient": "right"
+      }
+    },
+    "tooltip": [
+      {"field": "bmi", "type": "nominal", "title": "BMI Range"},
+      {"field": "beverage", "type": "nominal", "title": "Beverage Type"},
+      {"field": "percentage", "type": "quantitative", "title": "Percentage", "format": ".1f"},
+      {"field": "ci_low", "type": "quantitative", "title": "95% CI Low", "format": ".1f"},
+      {"field": "ci_high", "type": "quantitative", "title": "95% CI High", "format": ".1f"}
+    ]
+  },
+  "config": {
+    "view": {"stroke": null},
+    "font": "Arial"
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "title": {
+    "text": "Non-Alcoholic Beverage Consumption 2023-24",
+    "subtitle": "Apparent consumption in mL per capita per day - Australia",
+    "fontSize": 20,
+    "subtitleFontSize": 12
+  },
+  "width": 400,
+  "height": 400,
+  "data": {
+    "values": [
+      {"category": "Soft drinks", "value": 164.8, "rank": 1},
+      {"category": "Water", "value": 144.6, "rank": 2},
+      {"category": "Fruit and vegetable juices", "value": 32.5, "rank": 3},
+      {"category": "Fruit and vegetable drinks", "value": 15.3, "rank": 4},
+      {"category": "Energy drinks", "value": 13.1, "rank": 5},
+      {"category": "Electrolyte drinks", "value": 10.5, "rank": 6},
+      {"category": "Cordials", "value": 6.2, "rank": 7}
+    ]
+  },
+  "mark": {"type": "arc", "innerRadius": 80, "outerRadius": 140, "stroke": "#fff", "strokeWidth": 2},
+  "encoding": {
+    "theta": {"field": "value", "type": "quantitative", "stack": true},
+    "color": {
+      "field": "category",
+      "type": "nominal",
+      "scale": {
+        "domain": [
+          "Soft drinks",
+          "Water",
+          "Fruit and vegetable juices",
+          "Fruit and vegetable drinks",
+          "Energy drinks",
+          "Electrolyte drinks",
+          "Cordials"
+        ],
+        "range": ["#5B8DBE", "#E8803A", "#E15759", "#7BC7B8", "#76B947", "#ECC854", "#9C89CC"]
+      },
+      "legend": {
+        "title": "Bevarage type",
+        "orient": "right",
+        "labelLimit": 200
+      }
+    },
+    "order": {"field": "rank", "type": "ordinal"},
+    "tooltip": [
+      {"field": "rank", "type": "ordinal", "title": "Rank"},
+      {"field": "category", "type": "nominal", "title": "Category"},
+      {"field": "value", "type": "quantitative", "title": "mL per capita per day", "format": ".1f"}
+    ]
+  },
+  "view": {"stroke": null},
+  "config": {
+    "font": "Arial"
+  }
+}

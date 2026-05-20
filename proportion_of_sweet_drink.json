@@ -1,0 +1,81 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "title": "Proportion of intense-sweetened and sugar-sweetened beverages",
+  "data": {
+    "url": "proportion_of_sweet_drink.csv"
+  },
+  "width": 600,
+  "height": 300,
+  "layer": [
+    {
+      "mark": "bar",
+      "encoding": {
+        "y": {
+          "field": "beverage",
+          "type": "nominal",
+          "title": "Selected non-alcoholic beverages(a)",
+          "axis": {
+            "labelAngle": 0
+          },
+          "sort": ["Electrolyte drinks", "Energy drinks", "Cordials", "Soft drinks"]
+        },
+        "x": {
+          "field": "percentage",
+          "type": "quantitative",
+          "title": "Percent",
+          "stack": "normalize",
+          "axis": {
+            "format": ".0%"
+          }
+        },
+        "color": {
+          "field": "type",
+          "type": "nominal",
+          "scale": {
+            "domain": ["Intense-sweetened", "Sugar-sweetened"],
+            "range": ["#6ba3d5", "#2c5985"]
+          },
+          "legend": {
+            "title": null,
+            "orient": "bottom"
+          }
+        }
+      }
+    },
+    {
+      "transform": [
+        {
+          "window": [{"op": "sum", "field": "percentage", "as": "cumulative"}],
+          "groupby": ["beverage"],
+          "sort": [{"field": "type", "order": "ascending"}]
+        },
+        {
+          "calculate": "(datum.cumulative - datum.percentage/2) / 100",
+          "as": "text_position"
+        }
+      ],
+      "mark": {
+        "type": "text",
+        "color": "white",
+        "fontSize": 14,
+        "fontWeight": "bold"
+      },
+      "encoding": {
+        "y": {
+          "field": "beverage",
+          "type": "nominal",
+          "sort": ["Electrolyte drinks", "Energy drinks", "Cordials", "Soft drinks"]
+        },
+        "x": {
+          "field": "text_position",
+          "type": "quantitative"
+        },
+        "text": {
+          "field": "percentage",
+          "type": "quantitative",
+          "format": ".1f"
+        }
+      }
+    }
+  ]
+}
